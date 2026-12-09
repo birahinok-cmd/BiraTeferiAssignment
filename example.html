@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    
+</head>
+<body> <style>
+   .box{
+      display: inline-block;
+      background-color: antiquewhite;
+      width: 40px;
+      height: 30px;
+       text-align: left ;
+        
+      padding: 30px;
+   }
+   .box1{
+     
+     position: absolute;
+     
+    
+      display: inline-block;
+      background-color: antiquewhite;
+      width: 30px;
+      height: 30px;
+      padding: 30px;
+     
+
+   }
+   h1{
+      text-align:left;
+   }
+   .the{
+      position: relative;
+      
+    
+     
+    
+   }
+
+    
+   
+   .pro{
+      position: absolute;
+       
+      top: 30px;
+       
+      
+   }
+   .card{
+      position: relative;
+      width: 300px;
+      padding: 30px;
+      border: 1px solid #ddd;
+
+   }
+   .badge{
+      position: sticky;
+      top: 0px;
+      
+      background-color: red;
+      color: white ;
+      padding: 5px 10px;
+   }
+   p{
+      position: relative;
+     top: 1000px;
+   }
+   .section{
+      position: sticky ;
+      top: 0;
+      background-color: white ;
+   }
+  
+.sticky-header {
+  position: sticky;
+  top: 0px;               /* sticks when it hits the top of .scroll-box */
+  background: orange;
+  padding: 10px;
+  font-weight: bold;
+ 
+}
+.box {
+  width: 100px;
+  height: 100px;
+  position: sticky; 
+  top: 20px;/* z-index only works on positioned elements! */
+}
+
+.red {
+  background: red;
+  top: 20px;
+  left: 20px;
+  z-index: 2;
+}
+
+.blue {
+  background: blue;
+  top: 50px;
+  left: 50px;
+  z-index: 1; /* higher number → sits ON TOP of red */
+}
+
+
+</style>
+  <div class="box1">HTML</div>
+  <div class="box">CSS</div>
+  <div class="box">Javascript</div>
+  <h1>this is good </h1>
+  <div class="the "> https 
+
+           <div class="pro">  this is good example </div>
+
+           <div class="card">
+             <h2>css course </h2>
+              <span class="badge">new</span>
+           </div>
+         
+  
+   
+    <h2 class="section">products
+       </h2>
+    <p>product information....</p>
+    <p>more information....</p>
+    <p> more information</p>
+
+
+    <div class="scroll-box">
+  <div class="sticky-header">Header 1</div>
+  <p>Some content here...</p>
+  <p>More content...</p>
+  <p>Even more content to make it scrollable...</p>
+
+  <div class="sticky-header">Header 2</div>
+  <p>Content under header 2...</p>
+  <p>More content...</p>
+</div>
+
+
+
+<div class="box red">Red</div>
+<div class="box blue">Blue</div>
+
+
+
+
+</body>
+</html>

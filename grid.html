@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .container{
+           
+            display: grid;
+            width: 500px;
+          height: 700px;
+           grid-template-columns: 2fr 2fr 3fr 4fr;
+            grid-template-rows: 4fr 2fr;
+             font-size: 40px;
+            margin-bottom: 100px;
+           
+
+        }
+        .item1{
+            background-color: red;
+            
+        }
+         .item2{
+            background-color: rgb(98, 86, 86);
+        }
+         .item3{
+            background-color: rgb(102, 0, 255);
+        }
+         .item4{
+            background-color: rgb(0, 255, 166);
+        }
+         .item5{
+            background-color: rgb(6, 139, 59);
+        }
+         .item6{
+            background-color: rgb(0, 76, 255);
+        }
+         .item7{
+            background-color: rgb(255, 230, 0);
+        }
+         .item8{
+            background-color: rgb(131, 150, 145);
+            grid-row: 1/2;
+          grid-column: 4/span 5;
+        }
+/* this is a practice for the grid alignment properties justify content and align-content values  */
+
+
+          .containe{
+           
+            display: grid;
+            width: 600px;
+          height: 700px;
+          background-color: black;
+           grid-template-columns: 100px 100px;
+            grid-template-rows: 100px 100px  100px 100px;
+            justify-content: flex-end;
+            align-content: center;
+           
+             font-size: 40px;
+           
+
+        }
+        .ite1{
+            background-color: red;
+            align-self: flex-start;
+            
+        }
+         .ite2{
+            background-color: rgb(98, 86, 86);
+        }
+         .ite3{
+            background-color: rgb(102, 0, 255);
+        }
+         .ite4{
+            background-color: rgb(0, 255, 166);
+        }
+         .ite5{
+            background-color: rgb(6, 139, 59);
+        }
+         .ite6{
+            background-color: rgb(0, 76, 255);
+        }
+         .ite7{
+            background-color: rgb(255, 230, 0);
+        }
+         .ite8{
+            background-color: rgb(131, 150, 145);
+           
+        }
+
+
+        .conta{
+            font-size: large;
+            display: grid;
+            width: 400px;
+            height: 600px;
+             
+            grid-template-columns: 1fr 1fr 1fr;
+            grid-template-rows: 100px 100px;
+            align-items: center;
+            justify-items: center;
+         
+        }
+        .div{
+            color: aqua;
+              grid-column: 1/3; 
+            
+        }
+        .i{
+            color: rgb(41, 143, 109);
+            align-self: end;
+            
+        }
+
+      
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="item1">1</div>
+        <div class="item2">2</div>
+        <div class="item3">3</div>
+        <div class="item4">4</div>
+        <div class="item5">5</div>
+        <div class="item6">6</div>
+        <div class="item7">7</div>
+        <div class="item8">8</div>
+    </div>
+
+    <div class="containe">
+        <div class="ite1">1</div>
+        <div class="ite2">2</div>
+        <div class="ite3">3</div>
+        <div class="ite4">4</div>
+        <div class="ite5">5</div>
+        <div class="ite6">6</div>
+        <div class="ite7">7</div>
+        <div class="ite8">8</div>
+    </div>
+    
+
+
+    <div class="conta">
+        <div  class=" div"> this is a div container  </div>
+        <div class="i"> this is also a div container</div>
+    </div>
+</body>
+</html>

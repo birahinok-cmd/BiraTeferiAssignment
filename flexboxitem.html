@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        /* this are flexitem properties in 1,flex-grow    2,flex-shrink   3,align-self and 4,order  */
+        .container{
+            width: 800px;
+            height: 700px;
+            background-color: antiquewhite;
+            display: flex;
+            flex-direction: row;
+            margin-bottom: 100px;
+            
+           
+        }
+        .item1{
+            width: 150px;
+            height: 120px;
+            background-color: rgb(85, 0, 255);
+            flex-grow: 2;
+            align-self: flex-end;
+        }
+        .item2{
+            width: 150px;
+            height: 120px;
+            background-color: rgb(0, 255, 42);
+            flex-grow: 1;
+            align-self: flex-start;
+        }
+        .item3{
+            width: 150px;
+            height: 120px;
+            background-color: rgb(205, 205, 20);
+            flex-grow: 0;
+            align-self: center;
+        }
+        .item4{
+            width: 150px;
+            height: 120px;
+            background-color: rgb(222, 28, 202);
+            flex-grow: 3;
+            align-self: baseline;
+        }
+
+
+       /*  THIS IS A PRACTICE FOR THE FLEX-WRAP PROPERTIES IN CSS  */
+         .containe{
+            width: 500px;
+            height: 700px;
+            background-color: antiquewhite;
+            display: flex;
+            flex-direction: row;
+            justify-content: flex-start;
+             flex-wrap: wrap;
+             align-content: start;
+             
+            
+           
+           
+        }
+        .ite1{
+            width: 150px;
+            height: 120px;
+            background-color: rgb(85, 0, 255);
+         
+          
+        }
+        .ite2{
+            width: 150px;
+            height: 120px;
+            background-color: rgb(0, 255, 42);
+            
+            
+        }
+        .ite3{
+            width: 150px;
+            height: 120px;
+            background-color: rgb(205, 205, 20);
+            
+        }
+        .ite4{
+            width: 150px;
+            height: 120px;
+            background-color: rgb(222, 28, 202);
+
+             
+             
+        }
+
+
+      
+
+
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="item1">
+
+        </div>
+        <div class="item2"></div>
+        <div class="item3"></div>
+        <div class="item4">this is div</div>
+    </div>
+
+
+     <div class="containe">
+        <div class="ite1">
+
+        </div>
+        <div class="ite2"></div>
+        <div class="ite3"></div>
+        <div class="ite4">this is div</div>
+    </div>
+    <div class="contain">
+        <div class="it1">
+
+      
+</body>
+</html>

@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Wheat & Ember — Neighborhood Bakery & Cafe</title>
+<meta name="description" content="Wheat & Ember Bakery — fresh sourdough, pastries, cakes and coffee, baked daily.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Work+Sans:wght@400;500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ============ HEADER ============ -->
+<header class="site-header" id="top">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top">
+      <span class="logo-mark" aria-hidden="true">✦</span>
+      Wheat <em>&amp;</em> Ember
+    </a>
+
+    <nav class="main-nav" id="main-nav">
+      <a href="#board">Today</a>
+      <a href="#menu">Menu</a>
+      <a href="#story">Our Story</a>
+      <a href="#visit">Visit</a>
+      <a href="#contact">Contact</a>
+    </nav>
+
+    <a class="btn btn-order" href="#contact">Order on WhatsApp</a>
+
+    <button class="nav-toggle" id="nav-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="main-nav">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<!-- ============ HERO / CHALKBOARD ============ -->
+<section class="hero" id="board">
+  <div class="wrap hero-inner">
+    <div class="hero-copy">
+      <p class="eyebrow">Baked before sunrise</p>
+      <h1>Fresh from the oven, <span>every single day.</span></h1>
+      <p class="hero-sub">A small neighborhood bakery &amp; cafe making sourdough, pastries and coffee the slow way. No shortcuts, just flour, time and fire.</p>
+      <div class="hero-actions">
+        <a href="#menu" class="btn btn-primary">See the menu</a>
+        <a href="#contact" class="btn btn-ghost">Order on WhatsApp</a>
+      </div>
+    </div>
+
+    <div class="board-panel" aria-live="polite">
+      <p class="board-heading">Today's Board</p>
+      <p class="board-date" id="board-date">Loading today's date…</p>
+      <ul class="board-list" id="board-list">
+        <!-- filled by script.js -->
+      </ul>
+      <p class="board-note">Specials change daily — while stock lasts.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ MENU ============ -->
+<section class="menu" id="menu">
+  <div class="wrap">
+    <p class="eyebrow eyebrow-dark">The full spread</p>
+    <h2 class="section-title">Menu</h2>
+
+    <div class="menu-grid" id="menu-grid">
+      <!-- filled by script.js -->
+    </div>
+
+    <p class="menu-footnote">Prices in Ethiopian Birr (Br). Ask in-store about gluten-free and vegan options.</p>
+  </div>
+</section>
+
+<!-- ============ STORY ============ -->
+<section class="story" id="story">
+  <div class="wrap story-inner">
+    <div class="story-copy">
+      <p class="eyebrow eyebrow-dark">Why we bake</p>
+      <h2 class="section-title">Small batches, honest ingredients</h2>
+      <p>Wheat &amp; Ember started as a single home oven and a sourdough starter that's older than most of our regulars' phones. We still mill some of our own flour, still shape every loaf by hand, and still close the doors the moment the last tray sells out — usually by early afternoon.</p>
+      <p>Everything on the board today was flour and water yesterday. That's the whole philosophy.</p>
+      <ul class="story-stats">
+        <li><span class="num">04:30</span><span class="label">first loaves go in</span></li>
+        <li><span class="num">100%</span><span class="label">naturally leavened</span></li>
+        <li><span class="num">6</span><span class="label">days baking, weekly</span></li>
+      </ul>
+    </div>
+    <div class="story-visual" aria-hidden="true">
+      <svg viewBox="0 0 200 200" class="bread-icon">
+        <path d="M30 120 Q30 60 100 55 Q170 60 170 120 Q170 150 100 155 Q30 150 30 120 Z" />
+        <path class="score" d="M60 90 Q70 75 85 90" />
+        <path class="score" d="M95 85 Q105 68 120 85" />
+        <path class="score" d="M130 92 Q140 78 152 95" />
+      </svg>
+    </div>
+  </div>
+</section>
+
+<!-- ============ VISIT / HOURS / LOCATION ============ -->
+<section class="visit" id="visit">
+  <div class="wrap visit-inner">
+    <div class="visit-card">
+      <p class="eyebrow">Find us</p>
+      <h2 class="section-title">Visit the bakery</h2>
+      <address>
+        12 Ember Lane<br>
+        Bishoftu, Oromiya<br>
+        Ethiopia
+      </address>
+      <p class="visit-note">Street parking available. Look for the wood-fired chimney.</p>
+    </div>
+
+    <div class="hours-card">
+      <p class="eyebrow">Hours</p>
+      <table class="hours-table">
+        <tbody>
+          <tr><th>Mon – Fri</th><td>6:00 – 19:00</td></tr>
+          <tr><th>Saturday</th><td>6:00 – 19:00</td></tr>
+          <tr><th>Sunday</th><td>7:00 – 14:00</td></tr>
+        </tbody>
+      </table>
+      <p class="hours-note" id="open-status">Checking today's hours…</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CONTACT ============ -->
+<section class="contact" id="contact">
+  <div class="wrap contact-inner">
+    <div class="contact-copy">
+      <p class="eyebrow">Order or ask a question</p>
+      <h2 class="section-title">Get in touch</h2>
+      <p>Fill this in and we'll open WhatsApp with your message ready to send — no account or checkout needed. You can also call, email, or just walk in.</p>
+
+      <ul class="contact-links">
+        <li>
+          <span class="contact-label">WhatsApp / Phone</span>
+          <a href="tel:+251900000000">+251 900 000 000</a>
+        </li>
+        <li>
+          <span class="contact-label">Email</span>
+          <a href="mailto:hello@wheatandember.example">hello@wheatandember.example</a>
+        </li>
+        <li>
+          <span class="contact-label">Instagram</span>
+          <a href="#" target="_blank" rel="noopener">@wheatandember</a>
+        </li>
+      </ul>
+    </div>
+
+    <form class="order-form" id="order-form">
+      <label for="name">Your name</label>
+      <input type="text" id="name" name="name" placeholder="Almaz Tesfaye" required>
+
+      <label for="item">What would you like?</label>
+      <input type="text" id="item" name="item" placeholder="2 sourdough loaves, 1 cinnamon roll" required>
+
+      <label for="note">Anything else?</label>
+      <textarea id="note" name="note" rows="3" placeholder="Pickup time, allergies, etc. (optional)"></textarea>
+
+      <button type="submit" class="btn btn-primary btn-block">Send via WhatsApp</button>
+      <p class="form-hint" id="form-hint"></p>
+    </form>
+  </div>
+</section>
+
+<!-- ============ FOOTER ============ -->
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <p>Wheat &amp; Ember Bakery · Bishoftu, Ethiopia</p>
+    <p class="footer-receipt">Made with flour, fire &amp; plain HTML/CSS/JS.</p>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

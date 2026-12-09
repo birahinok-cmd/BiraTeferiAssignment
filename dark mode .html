@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Telegram-style Dark Mode</title>
+<style>
+  :root {
+    --bg: #ffffff;
+    --text: #000000;
+    --secondary-text: #707579;
+    --header-bg: #ffffff;
+    --bubble-out: #effdde;
+    --bubble-in: #f1f1f1;
+    --accent: #3390ec;
+    --border: #e4e4e4;
+  }
+ 
+  [data-theme="dark"] {
+    --bg: #0e1621;
+    --text: #ffffff;
+    --secondary-text: #8e99a3;
+    --header-bg: #17212b;
+    --bubble-out: #2b5278;
+    --bubble-in: #182533;
+    --accent: #6ab3f3;
+    --border: #101921;
+  }
+ 
+  * {
+    box-sizing: border-box;
+  }
+ 
+  body {
+    margin: 0;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    transition: background 0.25s ease, color 0.25s ease;
+  }
+ 
+  header {
+    background: var(--header-bg);
+    border-bottom: 1px solid var(--border);
+    padding: 14px 18px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    transition: background 0.25s ease, border-color 0.25s ease;
+  }
+ 
+  header h1 {
+    font-size: 18px;
+    margin: 0;
+  }
+ 
+  .toggle {
+    width: 46px;
+    height: 26px;
+    border-radius: 999px;
+    background: var(--border);
+    position: relative;
+    cursor: pointer;
+    border: none;
+    padding: 0;
+    transition: background 0.25s ease;
+  }
+ 
+  .toggle::after {
+    content: "";
+    position: absolute;
+    top: 3px;
+    left: 3px;
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    background: var(--accent);
+    transition: transform 0.25s ease;
+  }
+ 
+  [data-theme="dark"] .toggle::after {
+    transform: translateX(20px);
+  }
+ 
+  .chat {
+    flex: 1;
+    padding: 20px;
+    overflow-y: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+ 
+  .msg {
+    max-width: 70%;
+    padding: 10px 14px;
+    border-radius: 14px;
+    font-size: 15px;
+    line-height: 1.4;
+  }
+ 
+  .msg .time {
+    display: block;
+    font-size: 11px;
+    color: var(--secondary-text);
+    margin-top: 4px;
+    text-align: right;
+  }
+ 
+  .in {
+    background: var(--bubble-in);
+    align-self: flex-start;
+    border-bottom-left-radius: 4px;
+  }
+ 
+  .out {
+    background: var(--bubble-out);
+    align-self: flex-end;
+    border-bottom-right-radius: 4px;
+  }
+</style>
+</head>
+<body data-theme="light">
+ 
+<header>
+  <h1>Telegram Dark Mode Demo</h1>
+  <button class="toggle" onclick="toggleTheme()" aria-label="Toggle dark mode"></button>
+</header>
+ 
+<div class="chat">
+  <div class="msg in">Hey! Have you tried the new dark mode?<span class="time">10:24</span></div>
+  <div class="msg out">Yep, just switched it on 😎<span class="time">10:25</span></div>
+  <div class="msg in">Looks exactly like Telegram's theme.<span class="time">10:25</span></div>
+  <div class="msg out">That's the goal!<span class="time">10:26</span></div>
+</div>
+ 
+<script>
+  function toggleTheme() {
+    const body = document.body;
+    const current = body.getAttribute('data-theme');
+    const next = current === 'dark' ? 'light' : 'dark';
+    body.setAttribute('data-theme', next);
+    localStorage.setItem('theme', next);
+  }
+ 
+  // Restore saved theme on load
+  const saved = localStorage.getItem('theme');
+  if (saved) document.body.setAttribute('data-theme', saved);
+</script>
+ 
+</body>
+</html>

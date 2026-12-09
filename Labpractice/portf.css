@@ -1,0 +1,44 @@
+body{
+    margin: 0px;
+      background-image: url(Amu.jpeg)  ;
+      background-repeat: cover no-repeat ;
+      background-size: cover;
+    
+      
+   
+
+}
+
+
+header{
+    background-color: rgb(2, 164, 110);
+    padding: 25px;
+     text-align: center;
+     color: white;
+    border-bottom: 5px solid rgb(227, 227, 33);
+  
+
+}
+.h1-header{
+    margin-bottom: 15px;
+}
+
+
+nav{
+    background-color: rgb(12, 103, 173);
+    text-align: center;
+    
+    padding: 20px;
+    border: 2px solid yellow;
+}
+a{
+    color: white;
+    margin: 10px;
+}
+.pc-img{
+    background-image: url(pc.jpeg);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    max-height: 400px;
+}

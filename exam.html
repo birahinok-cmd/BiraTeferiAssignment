@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <style>
+
+      html{
+        font-size: 64%;
+      }
+        .input{
+           
+            display: flex;
+            align-items: center;
+            width: 100%;
+            max-width: 500px;
+            margin: auto;
+            border: 1px solid gray;
+            border-radius: 50px;
+            padding: 15px 20px;
+            box-sizing: border-box;
+            gap: 15px;
+
+        }
+        .input icon{
+          font-size: 25px;
+          color: #222;
+          flex-shrink: 0;
+
+        }
+        .input input{
+
+           flex: 1;
+
+           min-width: 0;
+           border: none;
+           outline: none;
+           background: transparent;
+           font-size: 20px;
+           padding: 5px 0;
+        }
+          h1{
+            font-size: 48px;
+            color: aqua;
+          }
+          p{
+            font-size: 20px;
+            color: rgb(34, 89, 71);
+          }
+
+          .h1and{
+            margin :100px ;
+            font-size: 16px;
+          }
+   @media(max-width:1000px){
+   html{
+         font-size: 50%;
+   }
+
+   }
+    @media(max-width:500px){
+     h1{
+        font-size: 20px;
+        color: blueviolet;
+ 
+   }
+   p{
+    font-size: 10px;
+    color: rgb(90, 195, 160);
+   }
+
+   }
+   
+    </style>
+</head>
+<body>
+
+      <h1 class="h1and">Lorem ipsum dolor sit amet consectetur, adipisicing elit. Tempore accusamus, praesentium quasi natus fugiat beatae officiis temporibus libero, possimus ullam necessitatibus saepe eveniet. Voluptates minus voluptate aliquid nostrum. Id, commodi. </h1>
+    <h1>this is a heading so it has a 48 px font size </h1>
+    <p>this is a paragraph text and it has a font size of 20px</p>
+    <div class="input">
+
+        <svg class="icon" class="http://www.w3.org/2000/svg" x="0px" y="0px" width="50" height="50" viewBox="0 0 24 24"><path d="M12,2C6.477,2,2,6.477,2,12c0,5.013,3.693,9.153,8.505,9.876V14.65H8.031v-2.629h2.474v-1.749 c0-2.896,1.411-4.167,3.818-4.167c1.153,0,1.762,0.085,2.051,0.124v2.294h-1.642c-1.022,0-1.379,0.969-1.379,2.061v1.437h2.995 l-0.406,2.629h-2.588v7.247C18.235,21.236,22,17.062,22,12C22,6.477,17.523,2,12,2z"></path></svg>
+
+        <input type="text" placeholder="example@gmail.com">
+
+    </div>
+    
+</body>
+</html>
